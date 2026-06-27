@@ -1,0 +1,8 @@
+{
+  "name": "Remix: The AI Syndicate",
+  "description": "An agentic AI productivity partner utilizing high accountability stakes, live status companion feeds, and parallel-timeline chaos simulations to defeat procrastination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
